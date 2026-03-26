@@ -1,0 +1,8 @@
+{
+  "name": "alert-link-gen-encode",
+  "private": true,
+  "description": "Compress state with lz-string for URL query param",
+  "dependencies": {
+    "lz-string": "^1.5.0"
+  }
+}
